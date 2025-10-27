@@ -1,237 +1,208 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #ffffff;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafc;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 2px solid #0077ff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: 700;
+  color: #0077ff;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0077ff;
+}
+
+#hero {
+  background: linear-gradient(135deg, #0077ff, #00c6ff);
+  color: #fff;
+  text-align: center;
+  padding: 6rem 2rem;
+  border-radius: 0 0 40px 40px;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+#hero h1 span {
+  color: #e0f3ff;
+}
+
+#hero p {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 2rem;
+  background: #fff;
+  color: #0077ff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(0,119,255,0.3);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0077ff;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(0,119,255,0.5);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.container h2 {
+  color: #0077ff;
+  font-size: 2rem;
+  border-left: 5px solid #00a8ff;
+  padding-left: 10px;
+  margin-bottom: 1rem;
+}
+
+.list-consequencias {
+  margin-top: 1.5rem;
+  padding-left: 2rem;
+  list-style: disc;
+}
+
+.list-consequencias li {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.list-consequencias strong {
+  color: #0077ff;
+}
+
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.images img {
+  width: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,119,255,0.3);
+}
+
+#dicas button {
+  background: #0077ff;
+  border: none;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#dicas button:hover {
+  background: #005fcb;
+}
+
+#dicas ul {
+  margin-top: 1rem;
+  list-style-type: disc;
+  padding-left: 2rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #f4f8ff;
+  border-left: 5px solid #0077ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,119,255,0.2);
+}
+
+.card span {
+  display: block;
+  margin-top: 1rem;
+  color: #0077ff;
+  font-weight: 600;
+}
+
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f9fafc;
+  border-top: 2px solid #0077ff;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  #hero h1 {
+    font-size: 2.2rem;
   }
-  
-  body {
-    background: #fff; 
-    color: #4a004a; 
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    line-height: 1.6;
-    font-size: 16px;
-  }
-  
-  .container {
-    max-width: 900px;
-    margin: 50px auto;
-    padding: 30px 25px 50px;
-    background: #fff0fb; 
-    border-radius: 16px;
-    box-shadow:
-      0 0 15px 2px rgba(255, 20, 147, 0.25);
-    border: 1.5px solid #ff1493;
-  }
-  
-  header {
-    background: linear-gradient(90deg, #ff007f, #e60073);
-    color: #fff;
-    padding: 40px 20px 35px;
-    text-align: center;
-    box-shadow: 0 0 15px #ff1493;
-    border-bottom: 2px solid #ff1493;
-    border-radius: 0 0 16px 16px;
-    user-select: none;
-  }
-  
-  header h1 {
-    font-weight: 800;
-    font-size: 3rem;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    text-shadow: 0 0 8px #ff1493;
-    margin-bottom: 10px;
-    font-family: 'Orbitron', sans-serif; 
-  }
-  
-  nav {
-    margin-top: 15px;
-  }
-  
   nav a {
-    color: #ff8fcf;
-    margin: 0 20px;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 1.2rem;
-    padding: 6px 12px;
-    border-radius: 8px;
-    transition: background-color 0.3s ease, color 0.3s ease;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 0.8rem;
   }
-  
-  nav a:hover {
-    background-color: #ff1493;
-    color: #fff;
-    box-shadow: 0 0 12px #ff1493;
-  }
-  
-  h2 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 2.5rem;
-    margin-bottom: 28px;
-    color: #ff1493;
-    border-bottom: 3px solid #ff1493;
-    padding-bottom: 12px;
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-  }
-  
-  p {
-    font-size: 1.2rem;
-    margin-bottom: 20px;
-    color: #4a004a;
-    line-height: 1.5;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  }
-  
-  .images {
-    display: flex;
-    gap: 25px;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-top: 25px;
-    margin-bottom: 40px;
-  }
-  
-  .images img {
-    width: 280px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 20px;
-    box-shadow:
-      0 0 15px rgba(255, 20, 147, 0.6);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-    cursor: pointer;
-    border: 2px solid transparent;
-  }
-  
-  .images img:hover {
-    transform: scale(1.08);
-    box-shadow:
-      0 0 25px rgba(255, 20, 147, 1);
-    border-color: #ff1493;
-  }
-  
-  ul {
-    list-style-type: square;
-    padding-left: 30px;
-    font-size: 1.2rem;
-    color: #4a004a;
-    margin-top: 15px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  }
-  
-  #toggleDicasBtn {
-    background: linear-gradient(90deg, #ff007f, #e60073);
-    border: none;
-    color: white;
-    padding: 15px 30px;
-    font-size: 1.1rem;
-    border-radius: 12px;
-    cursor: pointer;
-    margin-bottom: 25px;
-    box-shadow: 0 0 15px #ff1493;
-    transition: background 0.4s ease, box-shadow 0.4s ease;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    user-select: none;
-  }
-  
-  #toggleDicasBtn:hover {
-    background: #ff1493;
-    box-shadow: 0 0 25px #ff1493;
-  }
-  
-  footer {
-    background: linear-gradient(90deg, #ff007f, #e60073);
-    color: #fff;
-    text-align: center;
-    padding: 25px 15px;
-    font-size: 1rem;
-    letter-spacing: 0.08em;
-    box-shadow: 0 0 15px #ff1493;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    user-select: none;
-    margin-top: auto;
-  }
-  
-  @media (max-width: 900px) {
-    .container {
-      margin: 35px 15px;
-      padding: 25px 20px 40px;
-    }
-  
-    header h1 {
-      font-size: 2.5rem;
-    }
-  
-    h2 {
-      font-size: 2rem;
-    }
-  
-    p, ul {
-      font-size: 1.1rem;
-    }
-  }
-  
-  @media (max-width: 600px) {
-    nav {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-  
-    nav a {
-      margin: 10px 0;
-      font-size: 1.1rem;
-      padding: 8px 16px;
-    }
-  
-    .images {
-      flex-direction: column;
-      gap: 20px;
-    }
-  
-    .images img {
-      width: 100%;
-      height: auto;
-    }
-  
-    #toggleDicasBtn {
-      width: 100%;
-      padding: 16px 0;
-      font-size: 1.15rem;
-    }
-  
-    footer {
-      font-size: 0.95rem;
-      padding: 20px 10px;
-    }
-  }
-  
-  @media (max-width: 400px) {
-    body {
-      font-size: 14px;
-    }
-  
-    header h1 {
-      font-size: 2rem;
-    }
-  
-    h2 {
-      font-size: 1.6rem;
-    }
-  
-    p, ul {
-      font-size: 1rem;
-    }
-  
-    #toggleDicasBtn {
-      font-size: 1rem;
-      padding: 14px 0;
-    }
-  }
-  
+}
